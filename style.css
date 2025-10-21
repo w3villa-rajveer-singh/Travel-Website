@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.hero{ 
+    margin: 200px;
+}
+
+.btn {
+    background-color: black;
+    color: white;
+    border-radius: 70px;
+    width: 200px;
+}
+
+.btn:hover{
+    opacity: 0.8;;
+}
+
+.logo {
+    font-size: 35px;
+    margin-bottom: 12px;
+    font-weight: 700;
+} 
+
+.wrapper{
+    background-image: url(girl-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height:80vh;
+}
+
+ .head {
+    font-size: 70px;
+    font-weight: 900;
+}
+
+.para1{
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.para2{
+    font-size: 20px;
+    font-weight: 400;
+} 
+
+
+.card img {
+  height: 300px;
+  object-fit: cover;
+}
+
+
+.head2{
+    font-weight: 800;
+    font-size: 40px;
+}
+
+
+.footer {
+    background-color: #111;
+}
+
+.ft-items {
+    color: white;
+}
+
+
+
+@media (max-width: 1440px) and (min-width: 1024px){
+    .head {
+        font-size: 40px;
+        font-weight: 900;
+    }
+    
+    .para1{
+        font-size: 22px;
+        font-weight: 500;
+    }
+    
+    .para2{
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    .hero {
+        margin: 20px;
+        margin-top: 200px;
+    }
+
+    .places {
+        margin-top: 240px;
+    }
+}
+
+
+
+@media (min-width: 1445px){
+
+    .hero {
+        margin-top: 200px;
+    }
+
+    .places {
+        margin-top: 200px;
+    }
+
+}
+
+
+@media (max-width: 1024px) and (min-width: 768px){
+    .head {
+        font-size: 40px;
+        font-weight: 900;
+    }
+    
+    .para1{
+        font-size: 22px;
+        font-weight: 500;
+    }
+    
+    .para2{
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    .hero {
+        margin: 20px;
+        margin-top: 200px;
+    }
+
+    .places {
+        margin-top: 240px;
+    }
+}
+
+
+@media (max-width: 767px) and (min-width: 320px){
+    .head {
+        font-size: 40px;
+        font-weight: 900;
+    }
+    
+    .para1{
+        font-size: 22px;
+        font-weight: 500;
+    }
+    
+    .para2{
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    .hero {
+        margin: 20px;
+        margin-top: 200px;
+    }
+
+    .places {
+        margin-top: 200px;
+    }
+
+    .nav-list{
+       display: flex;
+       flex-direction: column !important;
+    }
+
+    
+}
+
+
