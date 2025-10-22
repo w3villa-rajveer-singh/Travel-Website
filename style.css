@@ -134,6 +134,15 @@
     .places {
         margin-top: 240px;
     }
+
+    .dis-btn {
+        width: 160px;
+    }
+
+    .card-body p{ 
+        font-size: 12px;
+    }
+
 }
 
 
@@ -162,12 +171,96 @@
         margin-top: 200px;
     }
 
-    .nav-list{
-       display: flex;
-       flex-direction: column !important;
-    }
 
-    
 }
 
 
+@media (max-width: 424px) and (min-width: 319px) {
+    .nav-links li {
+        font-size: 14px;
+    }
+}
+
+/* --- Base Styles --- */
+.navbar {
+  padding: 15px 30px;
+}
+
+/* Hamburger icon (hidden by default) */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: #333;
+  border-radius: 2px;
+}
+
+/* --- Media Query: show hamburger below 768px --- */
+@media (max-width: 768px) {
+  /* Show hamburger */
+  .hamburger {
+    display: flex;
+    margin-bottom: 20px;
+  }
+
+  /* Hide nav list initially */
+  .nav-list {
+    display: none !important;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    background: #fff;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    width: 220px;
+    border-radius: 8px;
+    padding: 10px 0;
+  }
+
+  /* When active */
+  .nav-list.show {
+    display: flex !important;
+  }
+
+  /* Stack items vertically */
+  .nav-links {
+    flex-direction: column !important;
+    gap: 15px;
+    margin: 10px 10;
+  }
+
+  .ex-btn {
+    margin-top: 10px;
+    display: none;
+  }
+}
+
+
+@media(max-width: 480px) {
+    footer .row{
+        display:flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+
+}
+
+@media (max-width: 425px) and (min-width: 375px){
+    .places{
+        margin-top: 250px;
+    }
+}
+
+@media (max-width: 375px) and (min-width: 315px){
+    .places{
+        margin-top: 200px;
+    }
+}
